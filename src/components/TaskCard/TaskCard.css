@@ -1,0 +1,78 @@
+
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #5e6c84;
+  margin-bottom: 12px;
+  padding-left: 8px;
+}
+
+.task-count {
+  background: #dfe1e6;
+  color: #42526e;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.task-card-container {
+  background: white;
+  padding: 12px;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  margin-bottom: 8px;
+  border-left: 4px solid #4c9aff;
+  transition: box-shadow 0.2s;
+}
+
+.task-tag-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.task-card-title {
+  font-size: 15px;
+  color: #2c3e50;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.task-card-container:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.task-card-container.wip { border-left-color: #0052cc; }
+.task-card-container.done { border-left-color: #36b37e; }
+
+.task-title {
+  font-size: 14px;
+  color: #172b4d;
+  margin-bottom: 10px;
+}
+
+.task-metadata {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-id {
+  font-size: 11px;
+  color: #6b778c;
+  text-transform: uppercase;
+}
+
+.task-user-avatar {
+  font-size: 14px;
+  filter: grayscale(1);
+}
+
+.task-card-container:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}

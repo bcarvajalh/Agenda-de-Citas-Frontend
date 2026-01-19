@@ -1,0 +1,105 @@
+.admin-page-container {
+  padding: 20px;
+  background-color: #f4f7f6;
+  min-height: 100vh;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.custom-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Estilo de la cabecera oscura (Header) */
+.custom-admin-table thead th {
+  background-color: #2c3e50; /* Color oscuro similar a la imagen */
+  color: white;
+  text-align: left;
+  padding: 12px 15px;
+  font-weight: bold;
+  border-right: 1px solid #3e4f5f;
+}
+
+.custom-admin-table thead th.action-header {
+  border-right: none;
+}
+
+/* Estilo de las celdas (Body) */
+.custom-admin-table tbody td {
+  padding: 10px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  color: #333;
+}
+
+.custom-admin-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9; /* Cebra sutil */
+}
+
+/* Estilo de los botones de acción */
+.action-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  border-right: none !important;
+}
+
+.btn-icon {
+  border: none;
+  border-radius: 3px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.btn-icon:hover {
+  opacity: 0.8;
+}
+
+/* Botón rojo (Delete) */
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* Símbolos pequeños simulando iconos de la imagen */
+.btn-icon::before {
+  font-size: 14px;
+}
+
+.admin-actions-footer {
+  display: flex;
+  justify-content: flex-end; /* Lo alinea a la derecha */
+  padding: 15px;
+  background-color: #fff;
+  border-top: 1px solid #ccc; /* Línea sutil de separación */
+}
+
+/* Estilo del botón de cerrar sesión */
+.logout-button {
+  background-color: #2c3e50; /* Mismo color que el header de tu imagen */
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background-color: #3e4f5f; /* Color un poco más claro al pasar el mouse */
+}
