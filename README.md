@@ -1,4 +1,4 @@
-# 💻 Frontend - Portal de Gestión de Usuarios y Proyectos
+# 💻 Frontend - Kanban
 
 Este es el cliente de la aplicación, desarrollado con **React** y **Vite**. La interfaz permite a los usuarios gestionar sus proyectos y ofrece un panel administrativo exclusivo para gestionar la base de usuarios del sistema.
 
