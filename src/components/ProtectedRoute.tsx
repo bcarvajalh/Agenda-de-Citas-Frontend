@@ -12,7 +12,7 @@ const ProtectedRoute = ({ allowedRole }: { allowedRole?: string }) => {
   }
 
   if (allowedRole && userRole !== allowedRole) {
-    const defaultPath = userRole === 'ADMIN' ? '/admin' : '/dashboard';
+    const defaultPath = userRole === 'MEDICO' ? '/medicos' : '/pacientes';
     return <Navigate to={defaultPath} replace />;
   }
 

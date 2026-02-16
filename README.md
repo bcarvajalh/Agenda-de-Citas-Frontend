@@ -1,4 +1,4 @@
-# 💻 Frontend - Kanban
+# 💻 Frontend - Agenda de citas
 
 Este es el cliente de la aplicación, desarrollado con **React** y **Vite**. La interfaz permite a los usuarios gestionar sus proyectos y ofrece un panel administrativo exclusivo para gestionar la base de usuarios del sistema.
 
@@ -47,11 +47,6 @@ Este es el cliente de la aplicación, desarrollado con **React** y **Vite**. La 
     ```bash
     npm run dev
     ```
-
-## 🚀 Despliegue
-
-Este frontend está listo para ser desplegado en plataformas como **Vercel** o **Netlify**. 
-Al desplegar, asegúrate de configurar las variables de entorno si tu proyecto las requiere para la URL de la API.
 
 ---
 Desarrollado por Brayan Stiven Carvajal Hernandez - 2026

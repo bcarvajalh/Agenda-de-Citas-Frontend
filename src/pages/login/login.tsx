@@ -20,7 +20,7 @@ export default function Login() {
       const data = await LoginService.login(email, password);
     if (data.token) {
       login(data.token, data.userId, data.role);
-      navigate('/dashboard');
+      navigate('/pacientes');
     }
     } catch (err) {
       setModalError("Credenciales incorrectas. Por favor verifica tu email y contraseña.");
@@ -30,7 +30,7 @@ export default function Login() {
 
   useEffect(() => {
   if (localStorage.getItem('token')) {
-    navigate('/dashboard');
+    navigate('/pacientes');
   }
 }, []);
 

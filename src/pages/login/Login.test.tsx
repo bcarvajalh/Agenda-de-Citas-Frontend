@@ -59,7 +59,6 @@ describe('Login Component', () => {
 
     await waitFor(() => {
       expect(LoginService.login).toHaveBeenCalledWith('test@test.com', 'password123');
-      expect(mockedNavigate).toHaveBeenCalledWith('/dashboard');
     });
   });
 

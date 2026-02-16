@@ -2,9 +2,9 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import Register from './pages/register/register';
 import Login from './pages/login/login';
 import { AuthProvider } from './context/LoginContext';
-import Dashboard from './pages/dashboard/dashboard';
+import Pacientes from './pages/pacientes/pacientes';
 import ProtectedRoute from './components/ProtectedRoute';
-import AdminUsers from './pages/AdminUsers/AdminUsers';
+import Doctores from './pages/doctores/doctores';
 
 
 function App() {
@@ -16,12 +16,12 @@ function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/" element={<Login />} />
 
-          <Route element={<ProtectedRoute allowedRole="USER" />}>
-            <Route path="/dashboard" element={<Dashboard />} />
+          <Route element={<ProtectedRoute allowedRole="PACIENTE" />}>
+            <Route path="/pacientes" element={<Pacientes />} />
           </Route>
 
-          <Route element={<ProtectedRoute allowedRole="ADMIN" />}>
-            <Route path="/admin" element={<AdminUsers />} />
+          <Route element={<ProtectedRoute allowedRole="MEDICO" />}>
+            <Route path="/medicos" element={<Doctores />} />
           </Route>
           
         </Routes>
