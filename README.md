@@ -5,10 +5,8 @@ Este es el cliente de la aplicación, desarrollado con **React** y **Vite**. La 
 ## ✨ Funcionalidades
 
 * **Autenticación Completa**: Registro e inicio de sesión con validación de credenciales.
-* **Panel de Administración**: Vista protegida con tabla de usuarios, disponible solo para roles `ADMIN`.
-* **Gestión de Usuarios**: Funcionalidad para visualizar y eliminar usuarios directamente desde la interfaz.
-* **Seguridad por Roles**: Protección de rutas para evitar que usuarios normales accedan a funciones administrativas.
-* **Diseño Responsivo**: Interfaz optimizada para diferentes tamaños de pantalla.
+* **Administración Citas**: Poder agendar, visualizar, eliminar citas.
+
 
 ## 🛠️ Tecnologías Utilizadas
 
